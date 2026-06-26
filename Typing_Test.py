@@ -103,15 +103,15 @@ def reset():
 window=tk.Tk()
 
 window.title("Typing Test")
-window.geometry("800x600")
+window.geometry("1920x1080")
 window.config(bg="#1e1e2e")
 
 #------------------------------------------------------------------------------passage display
 text_display = tk.Text(
     window,
-    font=("Consolas",16),
+    font=("Consolas",24),
     height=6,
-    width=50,
+    width=80,
     wrap="word" # txt dont get cut off
 )
 
@@ -123,7 +123,7 @@ text_display.tag_config("wrong", foreground="red")
 #-----------------------------------------------------------------------------user entry box
 entry = tk.Entry(
     window,
-    font=("Consolas",16),
+    font=("Consolas",24),
     width=40,
     insertbackground="white",
     bg="#45475a",
